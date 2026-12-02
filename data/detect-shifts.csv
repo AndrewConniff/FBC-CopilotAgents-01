@@ -1,0 +1,3 @@
+PacketId,PacketLabel,RangeStart,RangeEnd,Plan,Id,ShiftKey,BusinessDate,Location,Role,StartLocal,EndLocal,StartUTC,EndUTC,ElapsedMinutes,Staff
+1,Adatum Corporation - initial detection,2026-10-26,2026-10-26,Optimized,1,food-afternoon,2026-10-26,Studio-East,Food-Service,2026-10-26T14:00:00-04:00,2026-10-26T17:00:00-04:00,2026-10-26 18:00,2026-10-26 21:00,180,10
+1,Adatum Corporation - initial detection,2026-10-26,2026-10-26,Published,1,food-afternoon,2026-10-26,Studio-East,Food-Service,2026-10-26T14:00:00-04:00,2026-10-26T17:00:00-04:00,2026-10-26 18:00,2026-10-26 21:00,180,14

@@ -1,0 +1,2 @@
+PacketId,Id,Location,Role,StartLocal,EndLocal,StartUTC,EndUTC,ElapsedMinutes,Staff,ForecastDemand
+1,1,Studio-East,Food-Service,2026-10-26T14:00:00-04:00,2026-10-26T17:00:00-04:00,2026-10-26 18:00,2026-10-26 21:00,180,10,300

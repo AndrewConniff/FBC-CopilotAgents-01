@@ -1,0 +1,12 @@
+Packet: detect  |  Adatum Corporation - initial detection
+Range: 2026-10-26 to 2026-10-26 (inclusive and complete; absent rows inside the range mean zero scheduled coverage; dates outside it are unknown)
+Files: detect-shifts.xlsx (2 rows: Optimized and Published plans), detect-requirements.xlsx (1 rows)
+Time zone: America/New_York local times; StartUTC, EndUTC and ElapsedMinutes are supplied so daylight-saving changes are already handled.
+Columns (shifts): PacketId, PacketLabel, RangeStart, RangeEnd, Plan, Id, ShiftKey, BusinessDate, Location, Role, StartLocal, EndLocal, StartUTC, EndUTC, ElapsedMinutes, Staff
+Columns (requirements): PacketId, Id, Location, Role, StartLocal, EndLocal, StartUTC, EndUTC, ElapsedMinutes, Staff, ForecastDemand
+Rules: ShiftKey is a logical cohort key, never an employee ID. ForecastDemand is forecast evidence, never measured actual demand.
+Control totals (check in Excel before use - status bar Count and Sum):
+  detect-shifts.xlsx: 2 rows, 16 columns, Sum of Staff 24, Sum of ElapsedMinutes 360
+  detect-requirements.xlsx: 1 rows, 11 columns, Sum of Staff 10, Sum of ElapsedMinutes 180
+Store this packet only in your team's Lab files library (the single source of truth). If a total differs, re-copy the file; never edit values by hand.
+Released: kickoff.
